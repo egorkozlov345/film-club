@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Киноклуб - Фильмы</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand font-weight-bold" href="index.html">К/К Киноклуб</a>
+            <ul class="navbar-nav mr-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                <li class="nav-item"><a class="nav-link" href="list.html">Афиша</a></li>
+                <li class="nav-item"><a class="nav-link" href="form.html">Фильмы</a></li>
+            </ul>
+            <a class="btn btn-outline-dark" href="list.html#booking">Вступить в клуб</a>
+        </div>
+    </nav>
+    <div class="container mt-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="mb-0">Сейчас в кино</h2>
+            <a href="list.html" class="text-muted small">Все фильмы ↗</a>
+        </div>
+        <div class="row">
+            <!-- Карточка 1: Интерстеллар -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <div class="card-img-top img-interstellar"></div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start">
+                            <div>
+                                <h5 class="card-title mb-1">Интерстеллар</h5>
+                                <p class="card-text text-muted small mb-0">ФАНТАСТИКА • 2 Ч 49 МИН</p>
+                            </div>
+                            <span class="font-weight-bold text-warning">★ 8.6</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Карточка 2: Леон -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <div class="card-img-top img-leon"></div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start">
+                            <div>
+                                <h5 class="card-title mb-1">Леон</h5>
+                                <p class="card-text text-muted small mb-0">БОЕВИК / ДРАМА • 1 Ч 50 МИН</p>
+                            </div>
+                            <span class="font-weight-bold text-warning">★ 8.8</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Карточка 3: Начало -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <div class="card-img-top img-inception"></div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start">
+                            <div>
+                                <h5 class="card-title mb-1">Начало</h5>
+                                <p class="card-text text-muted small mb-0">ФАНТАСТИКА / ТРИЛЛЕР • 2 Ч 28 МИН</p>
+                            </div>
+                            <span class="font-weight-bold text-warning">★ 8.4</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-0">Киноклуб • С любовью к большому экрану. © 2026</p>
+        </div>
+    </footer>
+</body>
+</html>

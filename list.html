@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Киноклуб - Афиша и Запись</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand font-weight-bold" href="index.html">К/К Киноклуб</a>
+            <ul class="navbar-nav mr-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                <li class="nav-item"><a class="nav-link" href="list.html">Афиша</a></li>
+                <li class="nav-item"><a class="nav-link" href="form.html">Фильмы</a></li>
+            </ul>
+            <a class="btn btn-outline-dark" href="list.html#booking">Вступить в клуб</a>
+        </div>
+    </nav>
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-md-7">
+                <h2>Выбор киноклуба</h2>
+                <p class="text-muted small text-uppercase">Оценки участников</p>
+                <table class="table table-bordered">
+                    <thead class="thead-dark">
+                        <tr>
+                            <th>Фильм</th>
+                            <th>Жанр</th>
+                            <th>Длительность</th>
+                            <th>Рейтинг</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Побег из Шоушенка</td>
+                            <td>Драма</td>
+                            <td>2 ч 22 мин</td>
+                            <td>★ 8.9</td>
+                        </tr>
+                        <tr>
+                            <td>Леон</td>
+                            <td>Боевик / Драма</td>
+                            <td>1 ч 50 мин</td>
+                            <td>★ 8.8</td>
+                        </tr>
+                        <tr>
+                            <td>Интерстеллар</td>
+                            <td>Фантастика</td>
+                            <td>2 ч 49 мин</td>
+                            <td>★ 8.6</td>
+                        </tr>
+                        <tr>
+                            <td>Начало</td>
+                            <td>Фантастика / Триллер</td>
+                            <td>2 ч 28 мин</td>
+                            <td>★ 8.4</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="text-muted small">Хорошее кино. Честные мнения. Оценки нашего сообщества.</p>
+            </div>
+            <div class="col-md-5">
+                <div class="card p-4" id="booking">
+                    <h2>Запись на сеанс</h2>
+                    <p class="text-muted">Оставьте повседневность за дверью. Встретимся в кино.</p>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Имя</label>
+                            <input type="text" class="form-control" id="name" name="name" placeholder="Ваше имя">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" class="form-control" id="email" name="email" placeholder="Введите e-mail">
+                        </div>
+                        <button type="submit" class="btn btn-danger btn-block mt-4">Записаться</button>
+                    </form>
+                    <p class="text-center mt-3 mb-0 text-muted small">Большой экран. Новый взгляд на мир.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-0">Киноклуб • С любовью к большому экрану. © 2026</p>
+        </div>
+    </footer>
+</body>
+</html>
